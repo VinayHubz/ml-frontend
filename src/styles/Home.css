@@ -1,0 +1,87 @@
+/* =========================
+   HOME PAGE LAYOUT
+   ========================= */
+
+.home-wrapper {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* =========================
+   HOME CARDS
+   ========================= */
+
+.home-card {
+  background: #ffffff;
+  border-radius: 16px;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+/* =========================
+   UPLOAD IMAGE BUTTON
+   (CURVED / PILL STYLE)
+   ========================= */
+
+.upload-pill-btn {
+  background: #2563eb;
+  color: #ffffff;
+  padding: 16px 44px;
+  border-radius: 999px; /* fully curved */
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+  transition: all 0.2s ease;
+  text-align: center;
+  user-select: none;
+}
+
+.upload-pill-btn:hover {
+  background: #1e4fd6;
+  transform: translateY(-2px);
+}
+
+.upload-pill-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.35);
+}
+
+/* =========================
+   OUTPUT IMAGE
+   ========================= */
+
+.output-img {
+  max-width: 92%;
+  max-height: 100%;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+/* =========================
+   PLACEHOLDER / STATUS TEXT
+   ========================= */
+
+.placeholder {
+  color: #9ca3af;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* =========================
+   RESPONSIVE (OPTIONAL)
+   ========================= */
+
+@media (max-width: 900px) {
+  .home-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+

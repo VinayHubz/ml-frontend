@@ -1,0 +1,79 @@
+/* =========================
+   SCOPE PAGE CONTAINER
+   ========================= */
+
+.scope-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* =========================
+   PAGE TITLE
+   ========================= */
+
+.scope-container h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+/* =========================
+   SCOPE GRID
+   ========================= */
+
+.scope-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* =========================
+   SCOPE CARDS
+   ========================= */
+
+.scope-card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   CARD HEADINGS
+   ========================= */
+
+.scope-card h3 {
+  margin-bottom: 14px;
+  font-size: 20px;
+  color: #111827;
+}
+
+/* =========================
+   LIST STYLES
+   ========================= */
+
+.scope-card ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.scope-card li {
+  margin-bottom: 10px;
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .scope-container h2 {
+    font-size: 24px;
+  }
+
+  .scope-card {
+    padding: 22px;
+  }
+}
+

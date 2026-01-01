@@ -1,0 +1,65 @@
+/* =========================
+   APPLICATIONS PAGE CONTAINER
+   ========================= */
+
+.applications-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* =========================
+   PAGE TITLE
+   ========================= */
+
+.applications-container h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+/* =========================
+   APPLICATIONS GRID
+   ========================= */
+
+.applications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+/* =========================
+   APPLICATION CARD
+   ========================= */
+
+.application-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 16px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+  cursor: default;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect (professional & subtle) */
+.application-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .applications-container h2 {
+    font-size: 24px;
+  }
+
+  .application-card {
+    padding: 20px;
+    font-size: 15px;
+  }
+}
+
